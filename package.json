@@ -1,0 +1,22 @@
+{
+  "name": "back-avalia",
+  "version": "1.0.0",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "cls && nodemon server.js"
+  },
+  "keywords": [
+    "Senai",
+    "server",
+    "node"
+  ],
+  "author": "Henrico Ferrari Ferreira",
+  "license": "MIT",
+  "description": "Atividade de revisão",
+  "dependencies": {
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10"
+  }
+}
